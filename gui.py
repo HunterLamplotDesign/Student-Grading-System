@@ -1,7 +1,3 @@
-# Form implementation generated from reading ui file 'grading.ui'
-#
-# Created by: PyQt6 UI code generator
-# WARNING: Any manual changes made to this file will be lost when pyuic6 is run again.
 
 from PyQt6 import QtCore, QtGui, QtWidgets
 
