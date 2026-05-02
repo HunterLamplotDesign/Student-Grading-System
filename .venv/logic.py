@@ -1,5 +1,3 @@
-# logic.py
-# validation and grade calculation functions
 
 from typing import List, Tuple
 

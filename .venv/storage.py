@@ -1,5 +1,4 @@
-# storage.py
-# save student data to CSV
+
 
 import csv
 from typing import List
